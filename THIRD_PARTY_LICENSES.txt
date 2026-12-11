@@ -1,0 +1,37 @@
+VirtATC — Third-Party Open Source Licenses
+==========================================
+
+VirtATC incorporates the following open-source libraries, each governed
+by its respective license:
+
+1. Go Standard Library & golang.org/x/*
+   License: BSD-3-Clause
+   https://go.dev/LICENSE
+
+2. github.com/lxn/walk & github.com/lxn/win
+   License: BSD-3-Clause
+   https://github.com/lxn/walk
+
+3. github.com/sashabaranov/go-openai
+   License: Apache-2.0
+   https://github.com/sashabaranov/go-openai
+
+4. github.com/hajimehoshi/go-mp3
+   License: Apache-2.0
+   https://github.com/hajimehoshi/go-mp3
+
+5. github.com/gorilla/websocket
+   License: BSD-2-Clause
+   https://github.com/gorilla/websocket
+
+6. modernc.org/sqlite (and supporting modernc.org packages)
+   License: BSD-3-Clause
+   https://gitlab.com/cznic/sqlite
+
+7. github.com/google/uuid
+   License: BSD-3-Clause
+   https://github.com/google/uuid
+
+8. gopkg.in/Knetic/govaluate.v3
+   License: MIT
+   https://github.com/Knetic/govaluate

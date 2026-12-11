@@ -1,0 +1,90 @@
+VirtATC — Пользовательское соглашение (EULA) / Proprietary License
+Copyright (c) 2026 VirtATC. All rights reserved.
+
+========================================================================
+РУССКАЯ ВЕРСИЯ
+========================================================================
+
+Настоящее лицензионное соглашение регулирует использование программного
+обеспечения VirtATC (далее — «Программа»), включая исполняемые файлы
+(VirtATC.exe), сопутствующие ресурсы и пакеты для MSFS (msfs_panel).
+
+1. ПРАВА СОБСТВЕННОСТИ
+Все исключительные права на Программу принадлежат автору (VirtATC).
+Исходный код Программы является закрытым. Программа предоставляется по
+лицензии, а не продаётся.
+
+2. РАЗРЕШЁННОЕ ИСПОЛЬЗОВАНИЕ
+Пользователю предоставляется ограниченная, неисключительная,
+непередаваемая лицензия на скачивание, установку и запуск Программы
+для личного некоммерческого использования совместно с Microsoft Flight
+Simulator 2020 / 2024 в рамках действующего тестового доступа или
+оплаченной подписки.
+
+3. ОГРАНИЧЕНИЯ
+Запрещается:
+- модифицировать, декомпилировать, дизассемблировать или осуществлять
+  обратную разработку (reverse engineering) Программы;
+- продавать, сдавать в аренду, сублицензировать или распространять
+  Программу и её компоненты на сторонних ресурсах без письменного
+  согласия автора;
+- передавать личный API-ключ / ключ доступа третьим лицам, а также
+  пытаться обходить ограничения доступа, тарифов и лимитов сервера;
+- использовать Программу для реальной авиационной навигации или
+  управления воздушным движением (Программа предназначена исключительно
+  для развлекательных целей в авиасимуляторе).
+
+4. ОТКАЗ ОТ ГАРАНТИЙ («КАК ЕСТЬ»)
+Программа (включая тестовые / Альфа- и Бета-сборки) предоставляется
+на условиях «КАК ЕСТЬ» (AS IS), без каких-либо явных или подразумеваемых
+гарантий. Автор не несёт ответственности за сбои, потерю данных,
+прерванные полёты или любые косвенные убытки, возникшие в результате
+использования Программы.
+
+5. ТОВАРНЫЕ ЗНАКИ И СТОРОННИЕ КОМПОНЕНТЫ
+VirtATC является независимым проектом и не аффилирован с Microsoft
+Corporation или Asobo Studio. Microsoft Flight Simulator является
+зарегистрированным товарным знаком Microsoft Corporation.
+Список используемых сторонних библиотек приведён в файле
+THIRD_PARTY_LICENSES.txt.
+
+========================================================================
+ENGLISH VERSION
+========================================================================
+
+This End-User License Agreement ("EULA") governs your use of the VirtATC
+software ("Software"), including compiled binaries (VirtATC.exe),
+supporting assets, and MSFS panel packages.
+
+1. OWNERSHIP
+All right, title, and interest in and to the Software are owned by the
+author (VirtATC). All rights reserved. The Software is licensed, not
+sold.
+
+2. PERMITTED USE
+You are granted a limited, non-exclusive, non-transferable license to
+download, install, and run the Software for personal, non-commercial
+flight simulation use with Microsoft Flight Simulator 2020 / 2024 under
+an active test access or subscription.
+
+3. RESTRICTIONS
+You may not:
+- modify, decompile, disassemble, or reverse engineer the Software;
+- redistribute, resell, rent, sublicense, or mirror the Software without
+  prior written permission from the author;
+- share your personal access/API key with third parties or attempt to
+  bypass authentication, rate limits, or subscription checks;
+- use the Software for real-world aviation navigation or air traffic
+  control (simulation entertainment use only).
+
+4. DISCLAIMER OF WARRANTY ("AS IS")
+THE SOFTWARE (INCLUDING ALPHA/BETA BUILDS) IS PROVIDED "AS IS", WITHOUT
+WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR
+BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE
+USE OF THE SOFTWARE.
+
+5. TRADEMARKS & THIRD-PARTY COMPONENTS
+VirtATC is an independent project and is not affiliated with Microsoft
+Corporation or Asobo Studio. Microsoft Flight Simulator is a registered
+trademark of Microsoft Corporation. Third-party open-source notices are
+listed in THIRD_PARTY_LICENSES.txt.
